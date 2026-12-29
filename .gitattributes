@@ -8,3 +8,5 @@
 *.woff2 binary
 *.apk binary
 game/lib/** linguist-vendored
+game/js/** linguist-generated=false
+game/sw.js linguist-generated=false
