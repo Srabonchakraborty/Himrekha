@@ -1,0 +1,17 @@
+# signing keys must never be committed
+android/key/
+*.pem
+*.pk8
+*.jks
+*.keystore
+
+android/build/
+*.idsig
+tools/*.so
+tools/shot.png
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db

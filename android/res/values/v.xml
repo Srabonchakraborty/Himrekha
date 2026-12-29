@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources><string name="app">Himrekha</string><color name="ink">#0d1b22</color>
+<style name="Game" parent="@android:style/Theme.Material.NoActionBar.Fullscreen"><item name="android:windowBackground">@color/ink</item><item name="android:colorPrimary">@color/ink</item><item name="android:colorPrimaryDark">@color/ink</item><item name="android:statusBarColor">@color/ink</item><item name="android:navigationBarColor">@color/ink</item><item name="android:colorAccent">#d53a20</item></style></resources>
