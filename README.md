@@ -2,7 +2,7 @@
 
 A 3D alpine skiing game that runs in the browser. Pick a mountain, a ride and a time of day, then race five rivals through the gates to the frozen lake.
 
-[বাংলায় পড়ুন](README.bn.md) · [Play the live multiplayer version](https://claude.ai/artifact/PPZDuVLKQYBh8CUxNe9iBk) · [Android app](download)
+[**[Play it now](https://srabonchakraborty.github.io/Himrekha/)** · [Live multiplayer version](https://claude.ai/artifact/PPZDuVLKQYBh8CUxNe9iBk) · [Android app](download) · [বাংলায় পড়ুন](README.bn.md)](README.bn.md) · [Play the live multiplayer version](https://claude.ai/artifact/PPZDuVLKQYBh8CUxNe9iBk) · [Android app](download)
 
 ![The summit of Fuji with a skier, a snowmobile and a husky](docs/home.jpg)
 
